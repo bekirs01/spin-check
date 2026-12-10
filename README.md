@@ -1,6 +1,6 @@
-# Spin Check site
+# Vinyl RPM site
 
-Static legal site for the iOS app "Spin Check" (privacy policy and support page), planned for GitHub Pages at https://bekirs01.github.io/spin-check/.
+Static legal site for the iOS app "Vinyl RPM" (privacy policy and support page), planned for GitHub Pages at https://bekirs01.github.io/spin-check/.
 
 - `/` landing, `/privacy/`, `/support/`
 - English is written in the HTML (works without JavaScript); `assets/i18n.js` swaps in tr, en, es, de, fr, pt, it, ru, ja, zh.
